@@ -1,0 +1,49 @@
+================================================================================
+FBME Simulation Workflow System - Quick Start Guide
+================================================================================
+
+INSTALLATION:
+-------------
+1. Install dependencies:
+   pip install -r requirements.txt
+
+2. Run the system:
+   python run.py
+
+   OR use the startup scripts:
+   - Windows: start.bat
+   - Linux/Mac: ./start.sh
+
+USAGE:
+------
+Web UI (Recommended):
+  python run.py
+  Then open: http://127.0.0.1:5000
+
+Command-Line Workflow:
+  python run.py --workflow
+  python run.py --workflow --senders 5 --receivers 10 --messages 3
+
+Interactive Workflow:
+  python run.py --interactive
+
+Run Demos:
+  python run.py --demo cloudsim
+  python run.py --demo phase6
+
+Help:
+  python run.py --help
+
+PROJECT STRUCTURE:
+------------------
+- run.py              Main entry point (START HERE)
+- fbme/               Core implementation
+- ui/                 Web interface
+- tests/              Unit tests
+- demos/              Demo scripts
+- benchmarks/         Performance benchmarks
+
+For detailed documentation, see README.md
+
+================================================================================
+
